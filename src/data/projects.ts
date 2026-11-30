@@ -42,6 +42,8 @@ export const projects: Project[] = [
       'A book summary platform for busy people: gain more knowledge in less time, with summaries for those who barely have time to read.',
     image: summarist,
     imageAlt: 'Summarist home page',
+    imageFit: 'contain',
+    imageBackground: '#ffffff', // matches the logo's white background
     href: 'https://summarist-tau-one.vercel.app/',
     secondaryLink: { label: 'GitHub', href: 'https://github.com/robertandersonux/summarist' },
     linkLabel: 'View project',

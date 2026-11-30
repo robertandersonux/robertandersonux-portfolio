@@ -1,8 +1,20 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <!-- charset goes first: the browser needs it before it reads any text -->
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
+
+    <!-- What search results and link previews (LinkedIn, Slack, texts) show for this page -->
+    <meta name="description" content="Robert Anderson, UX designer and front-end developer. I design in Figma and build in React and TypeScript." />
+    <meta property="og:title" content="Robert Anderson | UX Designer & Front-End Developer" />
+    <meta property="og:description" content="Designed and built end to end. No handoff, nothing lost in translation." />
+    <meta property="og:image" content="https://www.robertandersonux.com/og-image.png" />
+    <meta property="og:url" content="https://www.robertandersonux.com/" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- "?v=2" makes browsers treat this as a new file, so anyone who cached an
+         older icon fetches the RAUX one. Bump the number whenever the icon changes. -->
+    <link rel="icon" type="image/png" href="/favicon.png?v=2" />
     <!-- The icon iPhones and iPads use when someone saves the site to their home screen -->
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />

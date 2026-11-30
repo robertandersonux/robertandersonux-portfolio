@@ -105,6 +105,8 @@ function Carousel() {
           style={{ background: project.imageBackground }}
           tabIndex={-1}
         >
+          {/* alt="" on purpose: these tiles are decorative copies. The real alt text
+              lives in projects.ts and is read out on the Projects section cards. */}
           <img src={project.image} alt="" />
         </a>
       ))}
